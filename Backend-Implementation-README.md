@@ -1,5 +1,5 @@
 
-***Microservice based Backend Service Deployments on AWS:***
+***Backend Deployment using Microservice based architecture on AWS Cloud:***
 
 To deploy a Spring Boot application using AWS CodePipeline, the general process involves setting up a CI/CD workflow that sources your code, builds it, and deploys it to a target environment such as Amazon ECS.  
 
