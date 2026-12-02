@@ -1,3 +1,12 @@
+<!--
+SPDX-FileCopyrightText: © 2026 SparkLink Technology Services
+SPDX-License-Identifier: Proprietary
+-->
+
+# Deployment stages on AWS Cloud (Video Links)
+
+
+
 **Backend Service Deployment on AWS Cloud:**
 
 1. *Creating AWS RDS MySQL Database:*   https://youtu.be/G6vraLdrA0I
@@ -28,4 +37,6 @@
 23. *Auto Code Deployment using Code Pipeline on S3:* https://youtu.be/xmsdUtcf09M
 24. *Delete the Services:* 
 
+---
+&copy; 2026 SparkLink Technology Services All rights reserved.
 
