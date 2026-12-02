@@ -12,3 +12,6 @@ https://github.com/sparklink-ts/aws-devops-cicd-using-ecs
 
 *Screenshots:*                                                                                                        
 https://github.com/sparklink-ts/aws-devops-cicd-using-ecs/blob/master/AWS-JSBM-RDS-Angular-ECS-CICD-Screenshots
+
+---
+&copy; 2026 Your Company Name. All rights reserved.
