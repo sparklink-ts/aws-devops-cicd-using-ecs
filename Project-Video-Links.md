@@ -1,6 +1,4 @@
-**AWS CICD Stages Video Links:**
-
-**Backend Service Deployment using AWS Services:**
+**Backend Service Deployment on AWS Cloud:**
 
 1. *Creating AWS RDS MySQL Database:*   https://youtu.be/G6vraLdrA0I
 2. *Create the Connection with GitHub Repository:* https://youtu.be/nifa7BmHYRk
@@ -19,7 +17,7 @@
 15. *Creating Application Load Balancer with required configuration:* https://youtu.be/v4W1uo98FJ8
 16. *Create API Gateway with required configuration:* https://youtu.be/6LIOXbBnp7M
 
-**Frontend Service Deployment using AWS Services:**
+**Frontend Service Deployment on AWS Cloud:**
 
 17. *Build and Run Employee Microservices on local system - Dev Env:* https://youtu.be/gY8zvqrps9E
 18. *Build and run Employee Service Frontend Application (Angular) on local system - Dev Env:* https://youtu.be/75Kj4vQVbMk
