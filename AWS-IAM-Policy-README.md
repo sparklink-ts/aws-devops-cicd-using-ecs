@@ -1,5 +1,5 @@
 <!--
-SPDX-FileCopyrightText: © 2026 SparkLink Technology Services
+SPDX-FileCopyrightText: © 2026 SparkHRM
 SPDX-License-Identifier: Proprietary
 -->
 
@@ -624,10 +624,11 @@ R-5-P-1. AmazonECSServiceRolePolicy		--AWS managed
 
 R-6. ecsTaskExecutionRole 
 
----
-&copy; 2026 SparkLink Technology Services All rights reserved.
 
 
 	Policy name 				Type
 
 R6-p-1. AmazonECSTaskExecutionRolePolicy	AWS managed
+
+---
+&copy; 2026 SparkHRM All rights reserved.
